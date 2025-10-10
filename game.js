@@ -1611,10 +1611,18 @@ class Boss extends GameObject {
 let game;
 
 function startGame() {
-    if (!game) {
-        game = new Game();
+    console.log('Start game button clicked!');
+    try {
+        if (!game) {
+            console.log('Creating new game instance...');
+            game = new Game();
+        }
+        console.log('Starting game...');
+        game.start();
+    } catch (error) {
+        console.error('Error starting game:', error);
+        alert('游戏启动出错: ' + error.message);
     }
-    game.start();
 }
 
 function restartGame() {
