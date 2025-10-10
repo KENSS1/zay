@@ -1,0 +1,30 @@
+{
+  "name": "thunderbolt-fighter",
+  "version": "1.0.0",
+  "description": "一个基于HTML5 Canvas的经典雷电类飞行射击游戏",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000",
+    "build": "echo 'No build step required for static HTML5 game'",
+    "dev": "npx http-server . -p 3000 -o"
+  },
+  "keywords": [
+    "html5",
+    "canvas",
+    "game",
+    "javascript",
+    "shoot-em-up",
+    "thunderbolt",
+    "fighter"
+  ],
+  "author": "KENSS1",
+  "license": "MIT",
+  "homepage": "https://github.com/KENSS1/zay#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KENSS1/zay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KENSS1/zay/issues"
+  }
+}
