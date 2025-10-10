@@ -216,11 +216,12 @@
         <audio id="powerupSound"></audio>
     </div>
 
-    <script src="game.js"></script>
+    <script src="./game.js"></script>
     <script>
         console.log('HTML loaded, game.js imported');
         window.onload = function() {
             console.log('Window loaded, DOM ready');
+            console.log('Checking if startGame function exists:', typeof startGame);
         };
     </script>
 </body>
